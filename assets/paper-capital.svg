@@ -22,4 +22,4 @@
 <text x="618" y="310" font-size="11" fill="#b6c9b7">美股挂钩合约</text><rect x="618" y="319" width="274" height="10" rx="5" fill="#3d5148"/><rect x="618" y="319" width="49" height="10" rx="5" fill="#b2c19e"/><text x="909" y="328" text-anchor="end" font-size="11" font-weight="600">11</text>
 
 
-<text x="30" y="400" font-size="12" font-weight="600" fill="#a6bbac">@ERun  纸上资本</text><circle cx="877" cy="396" r="4.5" fill="#8bcaa3"/><text x="889" y="400" font-size="12" font-weight="600" fill="#b6c9b7">采集中</text></g></svg>
+<text x="30" y="400" font-size="12" font-weight="600" fill="#a6bbac">@ERun  纸上资本</text><circle cx="877" cy="396" r="8" fill="#41dc80" opacity=".23"><animate attributeName="r" values="5;9;5" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".4;.05;.4" dur="2s" repeatCount="indefinite"/></circle><circle cx="877" cy="396" r="4.5" fill="#43e485"><animate attributeName="opacity" values=".65;1;.65" dur="2s" repeatCount="indefinite"/></circle><text x="889" y="400" font-size="12" font-weight="600" fill="#b6c9b7">采集中</text></g></svg>
