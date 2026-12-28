@@ -9,10 +9,10 @@
 
 
 <g>
-<rect x="30" y="108" width="213" height="90" rx="10" fill="#20352c"/><text x="46" y="132" font-size="12" fill="#b6c9b7">有效市场快照</text><text x="46" y="168" font-size="31" font-weight="700">2,765</text>
-<rect x="253" y="108" width="213" height="90" rx="10" fill="#202f29"/><text x="269" y="132" font-size="12" fill="#b6c9b7">采集完整率</text><text x="269" y="168" font-size="31" font-weight="700">97.2%</text>
-<rect x="476" y="108" width="213" height="90" rx="10" fill="#202f29"/><text x="492" y="132" font-size="12" fill="#b6c9b7">市场覆盖</text><text x="492" y="168" font-size="31" font-weight="700">61</text>
-<rect x="699" y="108" width="231" height="90" rx="10" fill="url(#wash)"/><text x="715" y="132" font-size="12" fill="#b6c9b7">研究状态</text><text x="715" y="163" font-size="22" font-weight="700">验证中</text>
+<rect x="30" y="108" width="213" height="90" rx="10" fill="#20352c"/><text x="46" y="132" font-size="12" fill="#b6c9b7">有效市场快照</text><text x="46" y="181" font-size="31" font-weight="700">2,765</text>
+<rect x="253" y="108" width="213" height="90" rx="10" fill="#202f29"/><text x="269" y="132" font-size="12" fill="#b6c9b7">采集完整率</text><text x="269" y="181" font-size="31" font-weight="700">97.2%</text>
+<rect x="476" y="108" width="213" height="90" rx="10" fill="#202f29"/><text x="492" y="132" font-size="12" fill="#b6c9b7">市场覆盖</text><text x="492" y="181" font-size="31" font-weight="700">61</text>
+<rect x="699" y="108" width="231" height="90" rx="10" fill="url(#wash)"/><text x="715" y="132" font-size="12" fill="#b6c9b7">研究状态</text><text x="715" y="179" font-size="22" font-weight="700">验证中</text>
 </g>
 <rect x="30" y="213" width="560" height="166" rx="10" fill="#1b2925" stroke="#34463d"/>
 
