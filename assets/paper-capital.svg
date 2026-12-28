@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+<title id="title">Paper Capital · Quantitative research lab</title><desc id="desc">Public project telemetry, not financial results. Illustrative curves have no price or signal coordinates.</desc>
+<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#dbe5dc" stroke-width=".75"/></pattern><linearGradient id="wash" x1="0" x2="1"><stop offset="0" stop-color="#edf3e8"/><stop offset="1" stop-color="#f9faf5"/></linearGradient></defs>
+<rect x="1" y="1" width="958" height="418" rx="20" fill="#f7f8f3" stroke="#cddacf"/>
+<g font-family="Arial, 'Microsoft YaHei', sans-serif" fill="#253c32">
+<text x="31" y="37" font-size="12" letter-spacing="2.8" fill="#67816e">E R U N  /  RESEARCH LAB</text>
+<text x="30" y="72" font-size="30" font-weight="700">Paper Capital</text><text x="253" y="70" font-size="14" fill="#647b6c">纸上资本 · 量化研究</text>
+<circle cx="789" cy="39" r="5" fill="#3b8763"/><text x="803" y="44" font-size="12" font-weight="700">COLLECTING</text>
+<text x="789" y="63" font-size="10" fill="#647b6c">2026-12-29 02:27 UTC+8</text>
+<path d="M30 90H930" stroke="#d1ddd2"/>
+<g>
+<rect x="30" y="108" width="213" height="90" rx="10" fill="#e9f0e6"/><text x="46" y="132" font-size="12" fill="#597765">有效市场快照</text><text x="46" y="168" font-size="31" font-weight="700">2,572</text><text x="46" y="186" font-size="10" fill="#65806c">verified complete snapshots</text>
+<rect x="253" y="108" width="213" height="90" rx="10" fill="#edf1eb"/><text x="269" y="132" font-size="12" fill="#597765">采集完整率</text><text x="269" y="168" font-size="31" font-weight="700">97.0%</text><text x="269" y="186" font-size="10" fill="#65806c">completed / completed attempts</text>
+<rect x="476" y="108" width="213" height="90" rx="10" fill="#edf1eb"/><text x="492" y="132" font-size="12" fill="#597765">市场覆盖</text><text x="492" y="168" font-size="31" font-weight="700">61</text><text x="492" y="186" font-size="10" fill="#65806c">50 crypto · 11 equity-linked</text>
+<rect x="699" y="108" width="231" height="90" rx="10" fill="url(#wash)"/><text x="715" y="132" font-size="12" fill="#597765">研究状态</text><text x="715" y="163" font-size="22" font-weight="700">验证中</text><text x="715" y="185" font-size="10" fill="#65806c">ongoing · no performance claims</text>
+</g>
+<rect x="30" y="213" width="560" height="166" rx="10" fill="#fff" stroke="#dce5da"/>
+<text x="46" y="238" font-size="13" font-weight="600">研究工作流示意</text><text x="570" y="238" text-anchor="end" font-size="10" fill="#7a8e7e">ILLUSTRATION · NOT MARKET DATA</text>
+<rect x="46" y="252" width="528" height="93" rx="4" fill="url(#grid)"/>
+<path d="M50 318 L74 314 L96 321 L118 307 L141 313 L166 285 L190 295 L214 287 L238 303 L263 291 L288 307 L312 283 L336 291 L360 270 L385 283 L409 279 L434 300 L457 288 L485 303 L512 284 L537 293 L569 266" stroke="#3f7d60" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50 334H569" stroke="#aebeb1" stroke-dasharray="3 5"/><text x="46" y="362" font-size="10" fill="#7a8e7e">Public schematic only · no actual market prices, zones, predictions, or trades.</text>
+<rect x="602" y="213" width="328" height="166" rx="10" fill="#fff" stroke="#dce5da"/>
+<text x="618" y="238" font-size="13" font-weight="600">采集覆盖</text>
+<text x="618" y="267" font-size="11" fill="#597765">数字资产</text><rect x="618" y="276" width="274" height="10" rx="5" fill="#e1ebe0"/><rect x="618" y="276" width="225" height="10" rx="5" fill="#49846a"/><text x="909" y="285" text-anchor="end" font-size="11" font-weight="600">50</text>
+<text x="618" y="310" font-size="11" fill="#597765">美股挂钩合约</text><rect x="618" y="319" width="274" height="10" rx="5" fill="#e1ebe0"/><rect x="618" y="319" width="49" height="10" rx="5" fill="#a7bca7"/><text x="909" y="328" text-anchor="end" font-size="11" font-weight="600">11</text>
+<text x="618" y="359" font-size="10" fill="#7a8e7e">Aggregate public market research only</text>
+<text x="30" y="402" font-size="11" fill="#647b6c">Data integrity · reproducibility · independent validation</text><text x="930" y="402" text-anchor="end" font-size="11" fill="#647b6c">ERun / 2026</text>
+</g></svg>
