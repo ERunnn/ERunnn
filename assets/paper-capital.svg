@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="396" viewBox="0 0 960 396" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="412" viewBox="0 0 960 412" role="img" aria-labelledby="title desc">
 <title id="title">Paper Capital · Quantitative research lab</title><desc id="desc">Public project telemetry, not financial results. Illustrative curves have no price or signal coordinates.</desc>
 <defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#30443a" stroke-width=".75"/></pattern><linearGradient id="wash" x1="0" x2="1"><stop offset="0" stop-color="#20342c"/><stop offset="1" stop-color="#25372f"/></linearGradient></defs>
-<rect x="1" y="1" width="958" height="394" rx="20" fill="#14201e" stroke="#34473e"/>
+<rect x="1" y="1" width="958" height="410" rx="20" fill="#14201e" stroke="#34473e"/>
 <g font-family="Arial, 'Microsoft YaHei', sans-serif" fill="#dfebdf">
 <text x="31" y="37" font-size="12" letter-spacing="2.8" fill="#a8bead">RESEARCH LAB</text>
 <text x="30" y="72" font-size="30" font-weight="700">Paper Capital</text><text x="253" y="70" font-size="14" fill="#9eaf9f">纸上资本</text>
@@ -15,11 +15,11 @@
 <rect x="699" y="108" width="231" height="90" rx="10" fill="url(#wash)"/><text x="715" y="132" font-size="12" fill="#b6c9b7">研究状态</text><text x="715" y="163" font-size="22" font-weight="700">验证中</text>
 </g>
 <rect x="30" y="213" width="560" height="166" rx="10" fill="#1b2925" stroke="#34463d"/>
-<text x="46" y="238" font-size="13" font-weight="600">模型演示</text>
+
 <rect x="46" y="248" width="528" height="112" rx="5" fill="url(#grid)"/><path d="M46 279H574M46 318H574" stroke="#40554b" stroke-width=".8"/><text x="54" y="263" font-size="13" font-weight="700">BTC</text><path d="M108 267L133 264L161 269L190 260L216 263L254 253L282 257L310 254L342 265L374 260L400 262L433 257" stroke="#8dc8a0" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M433 257Q455 253 475 252L501 257L530 251L553 249" stroke="#e6bf7b" stroke-width="2.4" stroke-dasharray="4 4" fill="none" stroke-linecap="round"/><text x="54" y="306" font-size="13" font-weight="700">XRP</text><path d="M108 299L137 303L165 300L194 306L224 290L255 295L282 289L310 301L339 292L371 299L400 294L433 296" stroke="#8dc8a0" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M433 296L453 298L476 293L505 302L528 304L553 310" stroke="#e6bf7b" stroke-width="2.4" stroke-dasharray="4 4" fill="none" stroke-linecap="round"/><text x="54" y="346" font-size="13" font-weight="700">NVDA</text><path d="M108 350L146 342L166 347L194 334L225 338L254 344L284 332L312 340L344 327L377 337L400 331L433 334" stroke="#8dc8a0" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M433 334L455 337L475 331L505 329L530 333L553 326" stroke="#e6bf7b" stroke-width="2.4" stroke-dasharray="4 4" fill="none" stroke-linecap="round"/><rect x="602" y="213" width="328" height="166" rx="10" fill="#1b2925" stroke="#34463d"/>
 <text x="618" y="238" font-size="13" font-weight="600">采集覆盖</text>
 <text x="618" y="267" font-size="11" fill="#b6c9b7">数字资产</text><rect x="618" y="276" width="274" height="10" rx="5" fill="#3d5148"/><rect x="618" y="276" width="225" height="10" rx="5" fill="#79b690"/><text x="909" y="285" text-anchor="end" font-size="11" font-weight="600">50</text>
 <text x="618" y="310" font-size="11" fill="#b6c9b7">美股挂钩合约</text><rect x="618" y="319" width="274" height="10" rx="5" fill="#3d5148"/><rect x="618" y="319" width="49" height="10" rx="5" fill="#b2c19e"/><text x="909" y="328" text-anchor="end" font-size="11" font-weight="600">11</text>
 
 
-</g></svg>
+<text x="30" y="400" font-size="12" font-weight="600" fill="#a6bbac">@ERun  纸上资本</text></g></svg>
