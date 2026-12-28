@@ -1,3 +1,3 @@
 # ERun
 
-![Paper Capital — private research project, public aggregate display and illustrative chart](./assets/paper-capital.svg)
+![Paper Capital — normalized 15-minute public price paths and experimental model projections, no specific price coordinates](./assets/paper-capital.svg)
