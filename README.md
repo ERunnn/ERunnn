@@ -1,3 +1,3 @@
 # ERun
 
-![Paper Capital — normalized 15-minute public price paths and experimental model projections, no specific price coordinates](https://raw.githubusercontent.com/ERunnn/ERunnn/9ce09ead15908309f938626e38cc8ae2cbc0e587/assets/paper-capital.svg)
+![Paper Capital — normalized 15-minute public price paths and illustrative simulated paths to experimental 15-minute model targets, no specific price coordinates](https://raw.githubusercontent.com/ERunnn/ERunnn/f45414790ebca3a0896011c2d80b4e1020f059ea/assets/paper-capital.svg)
